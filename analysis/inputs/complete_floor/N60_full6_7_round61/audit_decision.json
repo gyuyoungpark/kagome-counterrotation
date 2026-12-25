@@ -1,0 +1,36 @@
+{
+  "status": "lower_bound_rejects_disjoint_intervals",
+  "indices": [
+    1,
+    2
+  ],
+  "gap": 0.13392395217445596,
+  "internal_residual": [
+    1.554472132019959e-05,
+    1.8637922832959773e-05
+  ],
+  "per_state_packed_rounding_allowance": 4.8e-08,
+  "external_lower": [
+    0.08292172007905399,
+    0.058672978399562835
+  ],
+  "external_upper": [
+    null,
+    null
+  ],
+  "radius": [
+    null,
+    null
+  ],
+  "radius_sum": null,
+  "audited_response_buckets": [
+    24,
+    24
+  ],
+  "ground_audit": {
+    "external_lower": 0.005622439994255168,
+    "audited_buckets": 24,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0
+  }
+}

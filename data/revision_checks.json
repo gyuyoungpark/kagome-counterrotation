@@ -1,0 +1,131 @@
+{
+  "N60": {
+    "source_norm_sq": [
+      0.006121781444523161,
+      0.0061668541634865275,
+      0.006171101382092151
+    ],
+    "preliminary_to_zero_pp": {
+      "fraction_L": -14.885572994765292,
+      "fraction_H": 14.859467942584237,
+      "fraction_sum": -0.026105052181057964
+    },
+    "squared_overlap_old_rows_new_columns": [
+      [
+        0.9496840821742953,
+        0.04917391595411891
+      ],
+      [
+        0.04870248449539918,
+        0.9498745620032462
+      ]
+    ],
+    "preliminary_to_zero_checks": {
+      "gap_and_energies": false,
+      "each_Bplus_fraction": false,
+      "each_squared_overlap": false,
+      "opposite_local_circularity": true,
+      "covers_target_window": true
+    }
+  },
+  "clusters": [
+    {
+      "N": 48,
+      "step": 28,
+      "axes_B_deg_L_H_upper": [
+        59.99809909166628,
+        60.00232842892667,
+        59.99793896717449
+      ],
+      "eta_B_L_H_upper": [
+        -0.9099724450492102,
+        -0.9746805884212207,
+        0.9579039693323423
+      ],
+      "F_B": 0.9898265682631641,
+      "F_B_fixed_eta_range": [
+        0.8971059094192827,
+        0.9898265687683784
+      ],
+      "F_B_vs_upper": [
+        0.12369026672183513,
+        0.06527158023466935
+      ],
+      "F_all": 0.9976829321544932,
+      "individual_SW_squared_cosines": [
+        0.9986782326732626,
+        0.9998470725040929
+      ],
+      "mu": 0.9942832428681508,
+      "joint_weaker_fit_upper_bound": 0.5533873415511434,
+      "signed_cancellation_21_fraction": 0.7626542980983576,
+      "m1_amplitude_ratio_minus_rows_L_H_columns_A_C": [
+        [
+          0.9258549521762499,
+          0.9258547106083344
+        ],
+        [
+          0.927274705968308,
+          0.9272747437438015
+        ]
+      ],
+      "Aminus_Cminus_share_of_norm_squared": [
+        0.9974779305987459,
+        0.997817258890347
+      ],
+      "Bplus_source_norm_sq": 0.006171140448638779,
+      "Bplus_source_m1_fraction": 0.9299520680519963,
+      "ten_step_endpoint_abs_gap_change_J": 6.181054188658663e-05,
+      "ten_step_endpoint_max_fraction_change_pp": 0.016477148590357538
+    },
+    {
+      "N": 60,
+      "step": 61,
+      "axes_B_deg_L_H_upper": [
+        59.26894574382148,
+        60.51265454823119,
+        60.2012323273051
+      ],
+      "eta_B_L_H_upper": [
+        -0.8988238092137169,
+        -0.9839801759156269,
+        0.9562242584181626
+      ],
+      "F_B": 0.9812460978641737,
+      "F_B_fixed_eta_range": [
+        0.9031418988937513,
+        0.9812829110135158
+      ],
+      "F_B_vs_upper": [
+        0.13435989075094157,
+        0.055630768409809295
+      ],
+      "F_all": 0.9981796024228669,
+      "individual_SW_squared_cosines": [
+        0.9992259518328027,
+        0.9997633507129994
+      ],
+      "mu": 0.9945926533418986,
+      "joint_weaker_fit_upper_bound": 0.5519265200026005,
+      "signed_cancellation_21_fraction": 0.7768212740676429,
+      "m1_amplitude_ratio_minus_rows_L_H_columns_A_C": [
+        [
+          0.9102883747059042,
+          0.9098598979874649
+        ],
+        [
+          0.9111907910941196,
+          0.9113717357952119
+        ]
+      ],
+      "Aminus_Cminus_share_of_norm_squared": [
+        0.9975137785904407,
+        0.9978421782866619
+      ],
+      "Bplus_source_norm_sq": 0.006171101382092151,
+      "Bplus_source_m1_fraction": 0.9138516701611302,
+      "ten_step_endpoint_abs_gap_change_J": 2.6988296543350998e-05,
+      "ten_step_endpoint_max_fraction_change_pp": 0.011813972031091136
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "quantum_results_zip_sha256": "056b7a5646f428ecec8dca1471a49039e9a0271bc65142d5bba972d2597e8d6c",
+  "records": {
+    "results/N60_A6/stage_005.json": "dbdfd38782b7aba618dfb1ea1d9d8eaf9c18f50bc2d5ec778d075658224735f0",
+    "complete_floor/N60_full6_7/response.json": "ffd8cac55dc87bbe44382e92d45c22966785a3d9f16456978ea3b90ce4f65d0b",
+    "complete_floor/N60_full6_7/comparison.json": "72f999ceedbd71faf5630afe60080f3bd6377913a18401ae2591d30c2818e58d",
+    "complete_floor/N48_full6_7_round28/response.json": "fce9d3522deed1a05491bbb857044dfcfa557eccb8da7093b71cc555f9c93196",
+    "complete_floor/N60_full6_7_round61/response.json": "21daea6d49ccc56f8f71afe50a72f7ced4687df2db92fbfaf4e9990c9dff1501"
+  }
+}

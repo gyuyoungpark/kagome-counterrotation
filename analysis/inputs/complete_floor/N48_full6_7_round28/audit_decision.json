@@ -1,0 +1,37 @@
+{
+  "status": "disjoint",
+  "indices": [
+    1,
+    2
+  ],
+  "gap": 0.15211469528041555,
+  "internal_residual": [
+    1.1023458777787342e-05,
+    1.432474353914396e-05
+  ],
+  "per_state_packed_rounding_allowance": 3.84e-08,
+  "external_lower": [
+    0.09597688027865038,
+    0.05394460861595078
+  ],
+  "external_upper": [
+    0.09597688027865038,
+    0.05394460861595078
+  ],
+  "radius": [
+    0.09598794213742817,
+    0.053958971759489924
+  ],
+  "radius_sum": 0.1499469138969181,
+  "audited_response_buckets": [
+    64,
+    64
+  ],
+  "ground_audit": {
+    "external_lower": 0.005225330932454151,
+    "audited_buckets": 64,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0,
+    "external_upper": 0.005225330932454151
+  }
+}

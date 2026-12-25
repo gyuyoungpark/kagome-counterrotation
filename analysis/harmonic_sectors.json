@@ -1,0 +1,72 @@
+{
+  "parameters": {
+    "S": 1.0,
+    "J": 1.0,
+    "F": 1.0,
+    "A": 6.0,
+    "h": 0.1,
+    "q_dot_a": [
+      1.5707963267948966,
+      3.141592653589793
+    ]
+  },
+  "description": "Normal-ordered spin-1 harmonic middle mode, unrestricted bosons. P3 components are absolute probabilities within the full state.",
+  "records": [
+    {
+      "N": 48,
+      "geometry": [
+        16,
+        1,
+        10,
+        4
+      ],
+      "energy_J": 10.062006312111254,
+      "vacuum_P0": 0.9414993603581591,
+      "P1": 0.9396510838574359,
+      "P3": 0.058380450538051014,
+      "P_ge5": 0.001968465604513088,
+      "P3_three_distinct_sites": 0.05257294908564764,
+      "P3_two_sites": 0.00573403361469859,
+      "P3_unphysical_triple_on_one_site": 7.346783770478192e-05,
+      "errors": {
+        "metric": 7.395359330642084e-14,
+        "canonical_pair": 2.177713084370534e-15,
+        "symmetry_Z": 2.259195002957004e-15,
+        "vacuum_normalization": 2.3314683517128287e-15,
+        "creation_vector": 1.4039147685729444e-15,
+        "quasiparticle_normalization": 1.1102230246251565e-16,
+        "generating_function_P1": 4.631923955102018e-16,
+        "generating_function_P3": 3.872519676040896e-16,
+        "direct_Fock_P3": 6.938893903907228e-18
+      }
+    },
+    {
+      "N": 60,
+      "geometry": [
+        20,
+        1,
+        6,
+        5
+      ],
+      "energy_J": 10.062006312111256,
+      "vacuum_P0": 0.9274113608935425,
+      "P1": 0.9255907408304644,
+      "P3": 0.07143533544197914,
+      "P_ge5": 0.002973923727556421,
+      "P3_three_distinct_sites": 0.06542489160304439,
+      "P3_two_sites": 0.005938065224556904,
+      "P3_unphysical_triple_on_one_site": 7.237861437783337e-05,
+      "errors": {
+        "metric": 7.454723657452861e-14,
+        "canonical_pair": 2.799758040934359e-15,
+        "symmetry_Z": 2.929205031905642e-15,
+        "vacuum_normalization": 1.887379141862766e-15,
+        "creation_vector": 1.7956343621998265e-15,
+        "quasiparticle_normalization": 9.992007221626409e-16,
+        "generating_function_P1": 4.589743707676206e-16,
+        "generating_function_P3": 5.600570331885575e-16,
+        "direct_Fock_P3": 1.3877787807814457e-17
+      }
+    }
+  ]
+}

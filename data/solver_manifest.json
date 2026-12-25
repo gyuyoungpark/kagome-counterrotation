@@ -1,0 +1,55 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "Integrity checks for separately retained inputs and execution records. Member hashes refer to uncompressed bytes.",
+  "input_package": {
+    "archive": "Kagome_N48_N60_Complete_Floor_PC_20261205.zip",
+    "sha256": "37ed8bfddc679c4f6f712be41394b50432bba789bcbbed3722d46bc03578d83b",
+    "members": {
+      "bulk_N48_N60_20261205/backend.cpp": "30f52ab3ebc4402c68731a4e1a4a0b7f0a239eb4212bf9dca05d812cbbea8559",
+      "bulk_N48_N60_20261205/run.py": "86b8b865f35e55f40ad6628f3ceef5cf31543eb1367d5cfd21df6100bc6cc76a",
+      "bulk_N48_N60_20261205/complete_floor/prepare.py": "fb4d67d9f3dc642feac734896eb64626bdbc623803edef48d80640012fb341d3",
+      "bulk_N48_N60_20261205/complete_floor/solve.py": "582186bec1614efb586f6f72489ff09df42fcb144004cb479321e4b636f717dc",
+      "bulk_N48_N60_20261205/complete_floor/advance.py": "7e5bcecfe21fca5bf58b01df36adaa49a1caf604348aefa8df4c68bac310e51b",
+      "bulk_N48_N60_20261205/complete_floor/audit.py": "02ac1b536d438122e13c3bf37feffebf2aaccbb781d9c62c66d6518ca9f57717",
+      "bulk_N48_N60_20261205/complete_floor/overlap.py": "aba4a210603477e4a31fa286de2b433e372ed5d7f1f4053bf4b7b28087a0e8d9",
+      "bulk_N48_N60_20261205/complete_floor/packed.cpp": "2da489b50ea841712621d90482ee82f368e3a191975778d82546a3af60812ed5",
+      "bulk_N48_N60_20261205/complete_floor/floor_audit.cpp": "971179f6bf34bb02d5231104edc3ff145747d1534f5b2649289eb0eebf2f6004",
+      "bulk_N48_N60_20261205/complete_floor/flat_basis.hpp": "769e6f11d2226fd55569afad2a4a1ab38cb13a6717da62fe99ad88a235153865",
+      "bulk_N48_N60_20261205/complete_floor/cuda_solver.py": "57f71eab4212274639027485612687794038279b63849df5697565a86111a3a0",
+      "bulk_N48_N60_20261205/results/N48_A6/stage_003.npz": "fdafdf11b22ff1ed5d9d9e0c1e17f66be8da61406320ec03984517344068badc",
+      "bulk_N48_N60_20261205/results/N60_A6/stage_005.npz": "6f043619f16a83ae91a7a3ffc40fdae723e7f29970b453f53bc13fe7075a20ab"
+    }
+  },
+  "run_archive": {
+    "archive": "Kagome_N48_N60_results.zip",
+    "sha256": "056b7a5646f428ecec8dca1471a49039e9a0271bc65142d5bba972d2597e8d6c",
+    "members": {
+      "support/extended/solve.py": "55f1371ad6eb9b79efd77cc83be5ec9a7a9f5abb428458d0ebf60bc5a3d9dbf5",
+      "support/extended/cuda_solver.py": "4d23f08dfc3700227822d9e9cd82b7e62a1430ad64e364367af79d414b0e3a57",
+      "support/extended/packed_parallel.cpp": "e6e28e972ad96e6ca5e2a85948ee2b7bc2bb9bb3a0195e58744b2d4ec0c0b898",
+      "support/extended/install.py": "bd75fe902660994a2849bb363fbdb5e1e06248418c712abf37625582d94f55a6",
+      "support/track.py": "42a1279e925909e7c52397386c153434d731f4fe2d8ce7522b28b85b12738d49",
+      "support/run_targeted.py": "5b52a5f3db0c5badcccbc64b1e8f7ec63a7e50569065b8e4acea134efa6f9106",
+      "support/build_batch_audit.py": "6f3a053d4bb07a967b230a144ba598d7535978a7325a3c4ad132a132748fa7de",
+      "support/build_parallel_packed.py": "984e46ed0e28af2984a1723f89be1d1a75ef4f3e7ac398938972c1b167f0506f",
+      "support/recheck_inner.py": "47730122829ee7e4c46cb1077e586962c7af140d35af224f25da46b2a34ba67a",
+      "support/audit_decision.py": "8b911b4fe22ae3198006e1d5f88f9a7d9b1a37dba9596fe7fe703fb4642dc502",
+      "run_logs/setup.log": "14178ee47c59f6c12bf06ee0481d35fecc8e49936cf1bac42f9ed697d0402a41",
+      "run_logs/cuda_setup.log": "3e974cbe343140545976b6f11506fe92e7ad9d099ee2c01028b92af25e75a1fb",
+      "run_logs/parallel_packer_validation.log": "629aa30787e4bc22853d4e06a84414b0638c56585ff2b7ef6d2555cf8526b9c8",
+      "run_logs/extended_packing_validation.log": "53b6754bcd100dd9e1a0980d5e43174860e11eda012cd7f1bfb9087edac2ac14",
+      "run_logs/batch_audit_validation.log": "a35eac42579b98eb898ff8e5b6ca5bad2ec6cb5cbb55e035c66960e80c27047a",
+      "run_logs/audit_vector_column_validation.log": "c261c97e677eb3b0d4f1538aa51dea179da9456d892d1fc85fc2e84328e09054",
+      "complete_floor/N48_full6_7_round28/response.json": "fce9d3522deed1a05491bbb857044dfcfa557eccb8da7093b71cc555f9c93196",
+      "complete_floor/N48_full6_7_round28/comparison.json": "230516040b244190e2c61195d443a3a4df35ef7cb3fcb52a5604740e153fa5b3",
+      "complete_floor/N48_full6_7_round28/audit_decision.json": "209f447962bee5c1329ee9ad4f87f3d567669f39633fa2f485009d30fc1b5a2d",
+      "complete_floor/N48_full6_7_round28/audit_b64_t0/summary.json": "291cbacc7cce8476d30add09fd4bcd0b2d1fe2cf4ab82da5d6dbe0f79beb28b8",
+      "run_logs/N48_full6_7_round28_solve_cpu.log": "31cd4f98fe50132d3bc7044903c1058b2e83c78ef59b3ea038e577ffbef56e88",
+      "complete_floor/N60_full6_7_round61/response.json": "21daea6d49ccc56f8f71afe50a72f7ced4687df2db92fbfaf4e9990c9dff1501",
+      "complete_floor/N60_full6_7_round61/comparison.json": "df7a981138b7cf2dfc4d9a1001d39789d68a26f6d38a8901b952ae38fdf1341f",
+      "complete_floor/N60_full6_7_round61/audit_decision.json": "d25f511070b9a805b9f77a60dc44e9d9b7798840e43e83ce95b06020f1d0ea09",
+      "complete_floor/N60_full6_7_round61/audit_b64_t0/summary.json": "a601f9649ea76751b2c8759428710ba0628c93ee083bdacfd13fd7b7c9c9969a",
+      "run_logs/N60_full6_7_round61_solve_cpu.log": "9610a7175c0c5aa4b0997e82425a2abc3b7cfdb0d26bbe1c1697eaa124b41ee0"
+    }
+  }
+}

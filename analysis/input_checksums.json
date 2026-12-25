@@ -1,0 +1,11 @@
+{
+  "original_code": {
+    "check_kagome.py": "a7e0d0ae5a622ecda092bfb51e9e2f75d9cd76b4ff82cef9a727c3d94c3ec311",
+    "quantum_ed.py": "3f61a469b94d846bd434273a6f64e95bc84da1b4f75bbce3fe7fa5d1a9c9af8f",
+    "bulk_N48_N60_20261205/backend.cpp": "30f52ab3ebc4402c68731a4e1a4a0b7f0a239eb4212bf9dca05d812cbbea8559",
+    "bulk_N48_N60_20261205/run.py": "86b8b865f35e55f40ad6628f3ceef5cf31543eb1367d5cfd21df6100bc6cc76a",
+    "bulk_N48_N60_20261205/complete_floor/solve.py": "582186bec1614efb586f6f72489ff09df42fcb144004cb479321e4b636f717dc",
+    "bulk_N48_N60_20261205/complete_floor/packed.cpp": "2da489b50ea841712621d90482ee82f368e3a191975778d82546a3af60812ed5"
+  },
+  "quantum_results_zip_sha256": "056b7a5646f428ecec8dca1471a49039e9a0271bc65142d5bba972d2597e8d6c"
+}

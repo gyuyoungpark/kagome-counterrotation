@@ -1,0 +1,1368 @@
+[
+  {
+    "N": 48,
+    "round": 28,
+    "indices": [
+      1,
+      2
+    ],
+    "excitations_J": [
+      7.024585027241985,
+      9.870738417792362,
+      10.022853113072777,
+      10.495893417869562
+    ],
+    "ground": [
+      {
+        "index": 0,
+        "norm_sq": 0.9999999873889789,
+        "normalized_by_m": {
+          "0": 0.9325378796673005,
+          "2": 0.06490703016159244,
+          "4": 0.002485311785777844,
+          "6": 6.827803166767438e-05,
+          "8": 1.4785689776709961e-06,
+          "10": 2.1784244898387655e-08,
+          "12": 4.3898443774864017e-13
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 0,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.9325378796673005
+          },
+          {
+            "m": 2,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.06107713757851965
+          },
+          {
+            "m": 2,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.003829892583072791
+          },
+          {
+            "m": 4,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.0018558854211178344
+          },
+          {
+            "m": 4,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.0005230126094083711
+          },
+          {
+            "m": 4,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0001064137552516384
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.471250968603338e-05
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 1,
+            "probability": 2.372249332344118e-05
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 2,
+            "probability": 9.10802410281052e-06
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 3,
+            "probability": 7.350045553893037e-07
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 0,
+            "probability": 4.433513867772994e-07
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 1,
+            "probability": 5.750247588692276e-07
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 2,
+            "probability": 3.656977220623447e-07
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 3,
+            "probability": 8.746381707285613e-08
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 4,
+            "probability": 7.03129288926837e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.257980116150978e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 1,
+            "probability": 7.196410329371816e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 2,
+            "probability": 7.23114105170032e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 3,
+            "probability": 3.3662276323516628e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 4,
+            "probability": 6.796428659123115e-10
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 5,
+            "probability": 5.284290290056555e-11
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 3,
+            "probability": 6.670087034286841e-15
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 4,
+            "probability": 7.346351988474195e-14
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 5,
+            "probability": 3.40629336978189e-13
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 6,
+            "probability": 1.822149385142244e-14
+          }
+        ],
+        "mean_m": 0.14017702205584046
+      }
+    ],
+    "one_flip_amplitudes_ABC": [
+      {
+        "real": [
+          -0.07055123150348663,
+          -0.10590524226427078,
+          0.5984682440757751,
+          -0.05579608306288719
+        ],
+        "imag": [
+          0.4720999598503113,
+          -0.27822673320770264,
+          0.05376054346561432,
+          -0.017547890543937683
+        ]
+      },
+      {
+        "real": [
+          -0.5417030453681946,
+          0.004292352590709925,
+          -0.005058698821812868,
+          0.020664766430854797
+        ],
+        "imag": [
+          0.4094223976135254,
+          0.0021099145524203777,
+          0.004363746847957373,
+          -0.01351771131157875
+        ]
+      },
+      {
+        "real": [
+          -0.4734352231025696,
+          -0.284993052482605,
+          0.03455618396401405,
+          -0.006284654606133699
+        ],
+        "imag": [
+          -0.06095204874873161,
+          0.08604715764522552,
+          -0.5998837947845459,
+          0.05815140902996063
+        ]
+      }
+    ],
+    "response": [
+      {
+        "index": 0,
+        "norm_sq": 0.9999999475059133,
+        "normalized_by_m": {
+          "1": 0.9167808482325289,
+          "3": 0.07948967153029457,
+          "5": 0.003612879922841729,
+          "7": 0.00011405323500268299,
+          "9": 2.5395022256882294e-06,
+          "11": 7.57710645862188e-09
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.9167808482325289
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.05840457828399491
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.021085093246299667
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.0017218186699938577
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.0015674464480915846
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.000323614804756287
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.099471788040272e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 5.2126413879271745e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 2.6579511409218377e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 4.352591833790148e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.248723972758462e-07
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 9.325401647211138e-07
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 8.858706503757746e-07
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 3.501966760205621e-07
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 4.602233729493266e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.5586114654442125e-13
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 1.5117115278684832e-10
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 2.6118797489060113e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 3.193467936073912e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.4349067455835179e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 1.8552501412504526e-10
+          }
+        ],
+        "mean_m": 1.1741355739508423
+      },
+      {
+        "index": 1,
+        "norm_sq": 0.9999999952391362,
+        "normalized_by_m": {
+          "1": 0.17727406558681838,
+          "3": 0.7564929097260188,
+          "5": 0.06334565893175785,
+          "7": 0.0028067850437782705,
+          "9": 8.015318435713907e-05,
+          "11": 4.275272695948697e-07
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.17727406558681838
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.1462561488309353
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.6102367608950835
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.008405989626021558
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.041985676888524705
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.012953992417211587
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.00022712277605592301
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.001353429084174111
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0010210157537511749
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 0.00020521742979706152
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.253382322519004e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 2.4598907138833703e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 3.357598548592329e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.6157074109162296e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 2.5678353007007715e-06
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.4151503663060198e-11
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 1.052039359588626e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.3859451444508e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.7835045534099422e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 8.74711992082303e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 1.2576555501015903e-08
+          }
+        ],
+        "mean_m": 2.7838546661892916
+      },
+      {
+        "index": 2,
+        "norm_sq": 1.0000000503823612,
+        "normalized_by_m": {
+          "1": 0.7221537286326347,
+          "3": 0.2569982405952143,
+          "5": 0.019948673276230948,
+          "7": 0.0008741484476260105,
+          "9": 2.5069773607691822e-05,
+          "11": 1.3927468623906497e-07
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.7221537286326347
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.08901154398675026
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.16798669660846405
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.0039336280742503695
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.01211226077396112
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0039027844280194583
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 9.521543696925023e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.00040605792102257405
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0003098993385452589
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 6.297575108892727e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.3026175485624658e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 7.6250961564736e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.0325829568447466e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 5.017397687216814e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 7.988326469914773e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 5.448424671419078e-12
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 3.4175897073815186e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 4.487265643633931e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 5.8430273148755085e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 2.8443911200697394e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 4.104807321220247e-09
+          }
+        ],
+        "mean_m": 1.5992380159168322
+      },
+      {
+        "index": 3,
+        "norm_sq": 1.0000000074135924,
+        "normalized_by_m": {
+          "1": 0.007451975638889866,
+          "3": 0.9097139803631598,
+          "5": 0.07911182209578192,
+          "7": 0.003616113961090308,
+          "9": 0.00010560041367745543,
+          "11": 5.07527400613643e-07
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.007451975638889866
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.12658395975730682
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.7831300206058529
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.007607672090105923
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.05388603665903585
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.01761811334664014
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.00020990200381886253
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.0017288229636018687
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.001385987223889902
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 0.00029140176977967425
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.063138324464283e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 3.105231599855023e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 4.504927631335269e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 2.2705771607709452e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 3.7299114333787833e-06
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 6.198072549673222e-12
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 4.1842426861998556e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.4523752481643734e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 2.2626806881006285e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.1475689116617296e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 1.707447506222027e-08
+          }
+        ],
+        "mean_m": 3.158421811459415
+      }
+    ]
+  },
+  {
+    "N": 60,
+    "round": 61,
+    "indices": [
+      1,
+      2
+    ],
+    "excitations_J": [
+      7.024588151049787,
+      9.898194483293963,
+      10.03211843546842,
+      10.479681415601068
+    ],
+    "ground": [
+      {
+        "index": 0,
+        "norm_sq": 0.9999999545631344,
+        "normalized_by_m": {
+          "0": 0.9163897074214934,
+          "2": 0.07973502294899418,
+          "4": 0.0037470586471058023,
+          "6": 0.00012490903859686887,
+          "8": 3.24643923524478e-06,
+          "10": 5.550395160174201e-08,
+          "12": 6.228939492261878e-13
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 0,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.9163897074214934
+          },
+          {
+            "m": 2,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.07503047866054395
+          },
+          {
+            "m": 2,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.004704544288450227
+          },
+          {
+            "m": 4,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.0028943431822792253
+          },
+          {
+            "m": 4,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.000719583663690486
+          },
+          {
+            "m": 4,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0001331318011360908
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 0,
+            "probability": 6.9908833546699e-05
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 1,
+            "probability": 4.010034564711357e-05
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.3865791069572078e-05
+          },
+          {
+            "m": 6,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.0340683334842341e-06
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.1726388495442096e-06
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 1,
+            "probability": 1.2344442123487155e-06
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 2,
+            "probability": 6.847473553990472e-07
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.435143062835569e-07
+          },
+          {
+            "m": 8,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.109451166925082e-08
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.1431014275726846e-08
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 1,
+            "probability": 1.957052932789031e-08
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.6667400070570237e-08
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 3,
+            "probability": 6.570653774589487e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.1800040464653544e-09
+          },
+          {
+            "m": 10,
+            "sites_Sz_minus_one": 5,
+            "probability": 8.435010649977387e-11
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.1930881749367356e-14
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.0048995063279948e-13
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 5,
+            "probability": 4.89042199117439e-13
+          },
+          {
+            "m": 12,
+            "sites_Sz_minus_one": 6,
+            "probability": 2.1430917726581923e-14
+          }
+        ],
+        "mean_m": 0.1752342612788655
+      }
+    ],
+    "one_flip_amplitudes_ABC": [
+      {
+        "real": [
+          -0.33575302362442017,
+          -0.0032491222955286503,
+          -0.534159779548645,
+          0.04654489457607269
+        ],
+        "imag": [
+          0.3334331512451172,
+          -0.3605738878250122,
+          -0.1623024046421051,
+          0.03562411665916443
+        ]
+      },
+      {
+        "real": [
+          -0.6730986833572388,
+          0.004682296421378851,
+          0.0046791257336735725,
+          -0.023690035566687584
+        ],
+        "imag": [
+          0.004503317642956972,
+          0.004463804420083761,
+          -0.0024529227521270514,
+          0.005661042407155037
+        ]
+      },
+      {
+        "real": [
+          -0.34018629789352417,
+          -0.3597802221775055,
+          -0.14205659925937653,
+          0.024588504806160927
+        ],
+        "imag": [
+          -0.3289128541946411,
+          -0.015036572702229023,
+          0.5402478575706482,
+          -0.05290371924638748
+        ]
+      }
+    ],
+    "response": [
+      {
+        "index": 0,
+        "norm_sq": 0.9999999667629035,
+        "normalized_by_m": {
+          "1": 0.9009002895015079,
+          "3": 0.0938031419748533,
+          "5": 0.005100570111295996,
+          "7": 0.00019115448917975074,
+          "9": 4.831151468347257e-06,
+          "11": 1.2771694641553218e-08
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.9009002895015079
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.07215195648849743
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.021651185486355876
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.0027174390164198133
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.00201961298021374
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0003635181146624431
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 6.339909208177591e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 8.566400731661828e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 3.6854653064047315e-05
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 5.236736717309214e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 8.320999112605243e-07
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 1.927435950471246e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.5094257876423944e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 5.04857293811625e-07
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 5.733252516146736e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.8310579648419165e-13
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 2.822503029918771e-10
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 5.368220960655575e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 5.0166498631702154e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.8983436668571338e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 2.0604674208193218e-10
+          }
+        ],
+        "mean_m": 1.2091942682586623
+      },
+      {
+        "index": 1,
+        "norm_sq": 1.000000002158292,
+        "normalized_by_m": {
+          "1": 0.2597338410547573,
+          "3": 0.669885374470955,
+          "5": 0.06674785168557541,
+          "7": 0.0035158246882729793,
+          "9": 0.00011649358731668485,
+          "11": 6.145131227103988e-07
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.2597338410547573
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.1308666584891856
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.5390187159817693
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.009186077662543077
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.04575200646184354
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.011809767561188792
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.0003164249916828493
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.0018424693568239007
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.001154504713607242
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 0.0002024256261589868
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 5.784635538856493e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 4.1885663458789057e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 4.706321131024846e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.914984791917496e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 2.6102290896158836e-06
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.7232515658063633e-11
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 1.724532228531888e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 2.433781871759022e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 2.4304817218633013e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 9.901268575527343e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 1.1811522791916062e-08
+          }
+        ],
+        "mean_m": 2.62879519764361
+      },
+      {
+        "index": 2,
+        "norm_sq": 1.000000019145138,
+        "normalized_by_m": {
+          "1": 0.6237444647488667,
+          "3": 0.3419998623125513,
+          "5": 0.032494321276794434,
+          "7": 0.0017043366799973441,
+          "9": 5.671131709607806e-05,
+          "11": 3.036646942401282e-07
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.6237444647488667
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.10821099473372471
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.23378886757882658
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.006333073648011251
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.020582477397684117
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.005578770231099069
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.00020221178203090346
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.0008570502320533637
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0005482256968372764
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 9.684896907580049e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 3.5918110580795073e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 2.0043020259752356e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 2.2553182193360265e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 9.256486936584637e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.2668166483013006e-06
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 1.0296747202297747e-11
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 8.681093455187702e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 1.1834886986175778e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 1.215870166200555e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 4.910758511637753e-08
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 5.929832439547369e-09
+          }
+        ],
+        "mean_m": 1.8246597569959753
+      },
+      {
+        "index": 3,
+        "norm_sq": 0.9999999976751731,
+        "normalized_by_m": {
+          "1": 0.007432168181111701,
+          "3": 0.8941864487404849,
+          "5": 0.09315446516429345,
+          "7": 0.005055807840540643,
+          "9": 0.00017033591878675124,
+          "11": 7.741547825965592e-07
+        },
+        "by_m_and_double_sites": [
+          {
+            "m": 1,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.007432168181111701
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.12878260487994997
+          },
+          {
+            "m": 3,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.765403843860535
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.009821924901898723
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.06534144530233553
+          },
+          {
+            "m": 5,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.017991094960059198
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 0,
+            "probability": 0.00034878097863643104
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 1,
+            "probability": 0.0026354521386485466
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 2,
+            "probability": 0.0017524756881908187
+          },
+          {
+            "m": 7,
+            "sites_Sz_minus_one": 3,
+            "probability": 0.0003190990350648469
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 0,
+            "probability": 6.465196828352748e-06
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 1,
+            "probability": 5.94983013434492e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 2,
+            "probability": 7.040648213464666e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 3,
+            "probability": 2.9792381609597558e-05
+          },
+          {
+            "m": 9,
+            "sites_Sz_minus_one": 4,
+            "probability": 4.1735568707050675e-06
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 0,
+            "probability": 9.971760059717145e-12
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 1,
+            "probability": 7.64750047100364e-09
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 2,
+            "probability": 2.7158151528495294e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 3,
+            "probability": 3.3783901275322704e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 4,
+            "probability": 1.3962750074514915e-07
+          },
+          {
+            "m": 11,
+            "sites_Sz_minus_one": 5,
+            "probability": 1.7449281582166774e-08
+          }
+        ],
+        "mean_m": 3.1926960340795074
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "ground_0": {
+    "external_lower": 0.005622439994255168,
+    "audited_buckets": 24,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0
+  },
+  "response_1": {
+    "external_lower": 0.08292172007905399,
+    "audited_buckets": 24,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0
+  },
+  "response_2": {
+    "external_lower": 0.058672978399562835,
+    "audited_buckets": 24,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0
+  },
+  "split": 0.13392395217445596,
+  "sum_external_lower_over_split": 1.0572768812420392
+}

@@ -1,0 +1,26 @@
+{
+  "ground_0": {
+    "external_lower": 0.005225330932454151,
+    "audited_buckets": 64,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0,
+    "external_upper": 0.005225330932454151
+  },
+  "response_1": {
+    "external_lower": 0.09597688027865038,
+    "audited_buckets": 64,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0,
+    "external_upper": 0.09597688027865038
+  },
+  "response_2": {
+    "external_lower": 0.05394460861595078,
+    "audited_buckets": 64,
+    "total_buckets": 64,
+    "omitted_parent_bound": 0,
+    "external_upper": 0.05394460861595078
+  },
+  "split": 0.15211469528041555,
+  "sum_external_lower_over_split": 0.9855818901535363,
+  "residual_intervals_disjoint": true
+}

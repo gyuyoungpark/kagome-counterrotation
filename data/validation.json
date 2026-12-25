@@ -1,0 +1,8 @@
+{
+  "packed_matrix_max_error": 2.2478585733591585e-12,
+  "source_amplitude_max_error": 5.628878638953227e-17,
+  "full_Bplus_norm_error": 0.0,
+  "max_bucket_error": 1.7763568394002505e-15,
+  "exact_top16_exterior_keys_match_in_all_four_buckets": true,
+  "probe_matches_complete_forward_audit": 4.440892098500626e-16
+}
